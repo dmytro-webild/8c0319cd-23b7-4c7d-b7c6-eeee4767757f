@@ -107,7 +107,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/luxury-villa-with-infinity-pool-sunset-coastal-view_23-2151986080.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/luxury-villa-with-infinity-pool-sunset-coastal-view_23-2151986080.jpg?_wi=1"
       imageAlt="Hotel Leela Palace Dhemaji Exterior"
       mediaAnimation="slide-up"
       avatars={[
@@ -224,7 +224,7 @@ export default function LandingPage() {
           price: "₹1,800/night",
           rating: 4,
           reviewCount: "48",
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-luxury-comfortable-white-pillow-blanket-decoration-interior-bedroom_74190-12596.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-luxury-comfortable-white-pillow-blanket-decoration-interior-bedroom_74190-12596.jpg?_wi=1",
         },
         {
           id: "non-ac-std",
@@ -233,7 +233,7 @@ export default function LandingPage() {
           price: "₹1,200/night",
           rating: 4,
           reviewCount: "32",
-          imageSrc: "http://img.b2bpic.net/free-photo/creative-fengshui-practice-bedroom-arrangement_23-2149135755.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/creative-fengshui-practice-bedroom-arrangement_23-2149135755.jpg?_wi=1",
         },
         {
           id: "ac-exec",
@@ -297,7 +297,7 @@ export default function LandingPage() {
             text: "Inquire",
             href: "#contact",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/crispy-fried-meat-slices-served-with-vegetable-salad_140725-6607.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/crispy-fried-meat-slices-served-with-vegetable-salad_140725-6607.jpg?_wi=1",
         },
         {
           id: "lunch",
@@ -384,7 +384,7 @@ export default function LandingPage() {
           role: "Family Guest",
           company: "Assam",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/luxury-villa-with-infinity-pool-sunset-coastal-view_23-2151986080.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/luxury-villa-with-infinity-pool-sunset-coastal-view_23-2151986080.jpg?_wi=2",
           imageAlt: "hotel lobby reception clean modern",
         },
         {
@@ -393,7 +393,7 @@ export default function LandingPage() {
           role: "Business",
           company: "Guwahati",
           rating: 4,
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-luxury-comfortable-white-pillow-blanket-decoration-interior-bedroom_74190-12596.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-luxury-comfortable-white-pillow-blanket-decoration-interior-bedroom_74190-12596.jpg?_wi=2",
           imageAlt: "hotel lobby reception clean modern",
         },
         {
@@ -402,7 +402,7 @@ export default function LandingPage() {
           role: "Tourist",
           company: "Dhemaji",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/creative-fengshui-practice-bedroom-arrangement_23-2149135755.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/creative-fengshui-practice-bedroom-arrangement_23-2149135755.jpg?_wi=2",
           imageAlt: "hotel lobby reception clean modern",
         },
         {
@@ -411,7 +411,7 @@ export default function LandingPage() {
           role: "Visitor",
           company: "Delhi",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/crispy-fried-meat-slices-served-with-vegetable-salad_140725-6607.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/crispy-fried-meat-slices-served-with-vegetable-salad_140725-6607.jpg?_wi=2",
           imageAlt: "hotel lobby reception clean modern",
         },
       ]}
